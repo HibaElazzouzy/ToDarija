@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ToDarija | Moroccan AI Translator</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="moroccan-pattern"></div>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="brand">
+                <img src="icons/icon128.png" class="logo" alt="ToDarija Logo">
+
+                <div class="brand-text">
+                    <h1>ToDarija</h1>
+                    <p>Your Moroccan AI translator</p>
+                </div>
+            </div>
+
+           <div class="header-actions">
+
+    <span class="arabic-brand" lang="ar">دارجة</span>
+
+    <button id="open-panel"
+            class="panel-btn"
+            title="Open side panel"
+            aria-label="Open side panel">
+
+        <i class="fas fa-columns"></i>
+
+    </button>
+
+</div>
+        </header>
+
+        <!-- Input -->
+        <div class="text-container">
+
+            <div class="textarea-header">
+                <label for="input-text">Original text</label>
+            </div>
+
+            <div class="textarea-wrapper">
+
+                <textarea
+                    id="input-text"
+                    placeholder="Type or paste your text here..."
+                    rows="3"
+                    dir="auto"
+                    autofocus
+                ></textarea>
+
+                <div class="textarea-actions input-actions">
+                    <button id="clear-input" class="small-btn" title="Clear text">
+                        <i class="fas fa-xmark"></i>
+                        Clear
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="char-count" id="input-char-count">
+                0 characters
+            </div>
+
+        </div>
+
+        <!-- Translate -->
+        <button id="translate-btn" class="translate-btn">
+            <i class="fas fa-language"></i>
+            Translate to Darija
+        </button>
+
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <span>Translating into Darija...</span>
+        </div>
+
+        <!-- Output -->
+        <div class="text-container output-container">
+
+            <div class="textarea-header">
+                <label for="output-text">Moroccan Darija</label>
+            </div>
+
+            <div class="textarea-wrapper">
+
+                <textarea
+                    id="output-text"
+                    placeholder="Your translation will appear here..."
+                    rows="3"
+                    dir="rtl"
+                    readonly
+                ></textarea>
+
+                <div class="textarea-actions output-actions">
+                    <button id="copy-btn" class="small-btn" title="Copy translation" disabled>
+                        <i class="far fa-copy"></i>
+                        Copy
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="char-count" id="output-char-count">
+                0 characters
+            </div>
+
+        </div>
+
+        <!-- Reset -->
+        <button id="clear-all" class="clear-all-btn">
+            <i class="fas fa-rotate-left"></i>
+            Reset all
+        </button>
+
+        <div id="status-indicator" role="status" aria-live="polite">
+            <i class="fas fa-circle"></i>
+            Ready to translate
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <span>Inspired by Morocco</span>
+            <span class="footer-dot">·</span>
+            <span lang="ar" dir="rtl">صنع بروح مغربية</span>
+        </footer>
+
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>
